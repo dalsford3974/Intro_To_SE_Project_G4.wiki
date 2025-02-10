@@ -1,25 +1,25 @@
-Class 1:
+##Class 1:
 
-Chose a group
-Chose a leader
-discussed which language to use
-discussed break down for each section
-Created a groupme for communication
+Chose a group<br />
+Chose a leader<br />
+discussed which language to use<br />
+discussed break down for each section<br />
+Created a groupme for communication<br />
 
-Class 2:
+##Class 2:
 
-Began working individually on section one
-* Completed
-Worked collectively on section 2
-* Completed
-Started work on section 4
-Discussed what to complete next class
+Began working individually on section one<br />
+* Completed<br />
+Worked collectively on section 2<br />
+* Completed<br />
+Started work on section 4<br />
+Discussed what to complete next class<br />
 
-Class 3:
+##Class 3:
 
-Completed section 4
-We began working on readme file for the github
-We began working on the features section 3.0
-Worked on section 5
-* Completed
-Final touches complete for SRS document
+Completed section 4<br />
+We began working on readme file for the github<br />
+We began working on the features section 3.0<br />
+Worked on section 5<br />
+* Completed<br />
+Final touches complete for SRS document <br />
