@@ -8,8 +8,8 @@ Created a groupme for communication<br />
 
 #Class 2:
 
-Began working individually on section one<br />
-* Completed<br />
+* Began working individually on section one<br />
+** Completed<br />
 Worked collectively on section 2<br />
 * Completed<br />
 Started work on section 4<br />
