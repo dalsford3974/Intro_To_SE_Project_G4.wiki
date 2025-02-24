@@ -23,3 +23,15 @@
 * Worked on section 5<br />
      * Completed<br />
 * Final touches complete for SRS document <br />
+
+#Class 4:
+
+* Began working on sprint 2<br />
+* Created All use case diagrams <br />
+* Created all of the user classes <br />
+
+#Class 5:
+* Discussed using github <br />
+* Reviewed missed points on sprint 1<br />
+* Created the rest of the user stories<br />
+
