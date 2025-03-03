@@ -35,3 +35,7 @@
 * Reviewed missed points on sprint 1<br />
 * Created the rest of the user stories<br />
 
+#Class 6:
+* Assigned remaining sprint 2 objectives to members <br />
+* Worked on assigned objectives <br />
+
