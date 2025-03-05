@@ -2,17 +2,17 @@
 
 User Story 1:<br />
 As the user, I want to create an account, log in, log out<br />
-![SequenceDiagram_5-1](https://github.com/user-attachments/assets/cfd45262-9921-4692-9be7-cf80a2c6bea3)
-![SwimlaneDiagram_5-1](https://github.com/user-attachments/assets/2c10aaae-ffe7-4601-bec5-76b9f8712a7b)
-Sequence Diagram describing the interactions between different components of the program to allow a user to create their account, log in, and log out.
+![SequenceDiagram_5-1](https://github.com/user-attachments/assets/cfd45262-9921-4692-9be7-cf80a2c6bea3)<br/>
+![SwimlaneDiagram_5-1](https://github.com/user-attachments/assets/2c10aaae-ffe7-4601-bec5-76b9f8712a7b)<br/>
+Sequence Diagram describing the interactions between different components of the program to allow a user to create their account, log in, and log out.<br/>
 Swimlane Diagram further describing how the user, backend program, and database operate to perform these tasks.
 <br />
 
 User Story 2:<br />
 As the user, I want to view my account information, edit information, view order history, and return items<br />
-![SequenceDiagram_5-2](https://github.com/user-attachments/assets/806fe61a-3562-4d82-a577-028940c09d36)
-![SwimlaneDiagram_5-2](https://github.com/user-attachments/assets/a93a5acb-021e-4608-8289-aaa7cf76023a)
-Sequence Diagram describing the interactions required to allow the user to view/edit their account information, view their order history, and return an order.
+![SequenceDiagram_5-2](https://github.com/user-attachments/assets/806fe61a-3562-4d82-a577-028940c09d36)<br/>
+![SwimlaneDiagram_5-2](https://github.com/user-attachments/assets/a93a5acb-021e-4608-8289-aaa7cf76023a)<br/>
+Sequence Diagram describing the interactions required to allow the user to view/edit their account information, view their order history, and return an order.<br/>
 Swimlane Diagram further describing how the user, backend program, and database operate to perform these tasks.
 <br />
 
@@ -29,7 +29,7 @@ User Story 5:<br />
 As an admin, I would like to view and delete an account<br />
 ![Admin Sequence diagram](https://github.com/user-attachments/assets/0123bd27-9955-4077-91f4-8dd1e1d2aef8)
 ![Admin Swimlane](https://github.com/user-attachments/assets/277fd821-e90a-40bd-8023-b5ae9996b98f)
-Squence Diagram with details how deleting a user account would progress over time, and what it interacts with<br />
+Sequence Diagram with details how deleting a user account would progress over time, and what it interacts with<br />
 Swimlane Diagram detailing more specifics with the users interactions for the process<br />
 <br />
 
@@ -51,8 +51,8 @@ As a seller, I would like to be able to edit items and adjust quantity<br />
 
 User Story 9:<br />
 As a user, I would like to be able to delete my account<br />
-![SequenceDiagram_5-9](https://github.com/user-attachments/assets/95261bc4-180f-410d-bc7a-6dac2ddda51a)
-![SwimlaneDiagram_5-9](https://github.com/user-attachments/assets/3ae17c0a-6575-4310-b640-8f65f6e32de7)
-Sequence Diagram describing the interactions required to allow the user to delete their account.
-Swimlane Diagram further describing how the user, backend program, and database operate to perform these tasks.
+![SequenceDiagram_5-9](https://github.com/user-attachments/assets/95261bc4-180f-410d-bc7a-6dac2ddda51a)<br/>
+![SwimlaneDiagram_5-9](https://github.com/user-attachments/assets/3ae17c0a-6575-4310-b640-8f65f6e32de7)<br/>
+Sequence Diagram describing the interactions required to allow the user to delete their account.<br/>
+Swimlane Diagram further describing how the user, backend program, and database operate to perform these tasks.<br/>
 <br />
