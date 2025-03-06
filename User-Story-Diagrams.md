@@ -47,7 +47,12 @@ As a seller, I would like to list and remove items<br />
 
 User Story 8:<br />
 As a seller, I would like to be able to edit items and adjust quantity<br />
+![Copy of Editing items diagram](https://github.com/user-attachments/assets/a154b0d2-6044-469b-a960-a7b130fd85a9)
+![Editing items diagram](https://github.com/user-attachments/assets/8ba367d3-e523-42f4-8e1c-0533b018675e)
+
 <br />
+
+
 
 User Story 9:<br />
 As a user, I would like to be able to delete my account<br />
