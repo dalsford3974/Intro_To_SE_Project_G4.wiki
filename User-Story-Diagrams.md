@@ -21,13 +21,16 @@ As the user, I want to view my cart, remove an item, and checkout<br />
 ![ViewRemoveCheckoutSequence](https://github.com/user-attachments/assets/21bc3bda-f626-4706-aaa9-f5f8f10bbe53)
 ![viewRemoveCheckoutSwimlane](https://github.com/user-attachments/assets/ddaf4f11-f1c1-429e-a77d-5220a2428422)
 <br />
+Sequence Diagram which shows how the buyer class, database, and the user interact when viewing the cart, removing an item and checking out.<br />
+Swimlane Diagram shows what information/functions that are passed between each layer of the program.<br />
 
 User Story 4:<br />
 As the user I want to search for an item, and add it to cart<br />
 ![SearchAddSequence](https://github.com/user-attachments/assets/d662b548-1fdf-4354-a3b1-40690ebd569b)
 ![SearchAddSwimlane](https://github.com/user-attachments/assets/f2cf040d-8356-4b13-97de-86b4fd105d73)
 <br />
-
+Sequence Diagram which shows how the buyer class, database, and the user interact when searching for an item and adding it to the cart.<br />
+Swimlane Diagram shows what information/functions that are passed between each layer of the program for each step in the above process.<br />
 
 
 
