@@ -18,11 +18,15 @@ Swimlane Diagram further describing how the user, backend program, and database 
 
 User Story 3:<br />
 As the user, I want to view my cart, remove an item, and checkout<br />
+![viewRemoveCheckoutSwimlane](https://github.com/user-attachments/assets/ddaf4f11-f1c1-429e-a77d-5220a2428422)
 <br />
 
 User Story 4:<br />
 As the user I want to search for an item, and add it to cart<br />
+![SearchAddSwimlane](https://github.com/user-attachments/assets/f2cf040d-8356-4b13-97de-86b4fd105d73)
 <br />
+
+
 
 
 User Story 5:<br />
