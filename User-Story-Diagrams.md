@@ -47,9 +47,9 @@ Swimlane Diagram detailing more specifics with the users interactions for the pr
 
 User Story 7:<br />
 As a seller, I would like to list and remove items<br />
-![Selling items activity](https://github.com/user-attachments/assets/c76853c0-efb
+![Selling items activity](https://github.com/user-attachments/assets/c76853c0-efb7-4af5-9eb5-a22b3cb3686e)
 ![Selling items sequence](https://github.com/user-attachments/assets/d2e03afb-7f4f-4ff1-b68b-8cc1fa4d8d03)
-7-4af5-9eb5-a22b3cb3686e)
+
 
 <br />
 
