@@ -39,3 +39,9 @@
 * Assigned remaining sprint 2 objectives to members <br />
 * Worked on assigned objectives <br />
 
+#Class 7:
+* Assigned front/backend objectives to members<br />
+* Decided to use Flask for frontend development<br />
+
+
+
