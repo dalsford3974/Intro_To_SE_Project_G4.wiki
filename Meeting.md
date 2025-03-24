@@ -43,5 +43,10 @@
 * Assigned front/backend objectives to members<br />
 * Decided to use Flask for frontend development<br />
 
+#Class 8:
+* Started frontend development<br />
+* Worked on databases<br />
+* Updated SRS document with new changes<br />
+
 
 
