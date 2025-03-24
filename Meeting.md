@@ -44,6 +44,7 @@
 * Decided to use Flask for frontend development<br />
 
 #Class 8:
+* Reviewed missing points from Sprint 2/grade correction<br />
 * Started frontend development<br />
 * Worked on databases<br />
 * Updated SRS document with new changes<br />
