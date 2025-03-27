@@ -49,5 +49,9 @@
 * Worked on databases<br />
 * Updated SRS document with new changes<br />
 
-
+#3/27/2025 Aditional Meeting
+* Created the base home page and navigation bar<br />
+* worked on creating forms to collect information from the user<br />
+* Continuing updating SRS Document
+* Read lots of flask and sqlalchemy documentation
 
