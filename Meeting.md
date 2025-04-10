@@ -55,3 +55,7 @@
 * Continuing updating SRS Document
 * Read lots of flask and sqlalchemy documentation
 
+#Class 9:
+* Presented our progress to the class
+* created the view and edit account pages
+
